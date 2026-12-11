@@ -17,11 +17,16 @@
 
 Если Claude Code отсутствует, сам архив не устанавливает приложение. В Codex можно установить папку `plugins/tilup/skills/tilup-design-system` в личный каталог skills; правила совместимы, но необходимые Figma-инструменты подключаются отдельно.
 
-## GitHub
+## Установка из GitHub
 
-Целевой аккаунт: `nurdauletonaltay-ux`; репозиторий: `tilup-plugins`.
+Репозиторий Private: https://github.com/nurdauletonaltay-ux/tilup-plugins . Для установки нужен доступ этого GitHub-аккаунта и настроенная авторизация Git.
 
-Архив является готовым содержимым репозитория `tilup-plugins`; удалённый репозиторий не включён в локальный пакет. Загрузите папку в свой Public или Private репозиторий. После публикации добавьте marketplace по фактическому `owner/tilup-plugins` и установите `tilup@tilup-plugins`. Для Private потребуется авторизация в GitHub. Не подставляйте чужое имя владельца.
+```text
+/plugin marketplace add nurdauletonaltay-ux/tilup-plugins
+/plugin install tilup@tilup-plugins
+```
+
+На этом компьютере скилл уже скопирован в личные каталоги Claude и Codex. Полная установка marketplace через `/plugin` ещё не запускалась: CLI Claude Code не найден в PATH. Если затем устанавливаете плагин, сначала уберите личную копию скилла из загрузки, чтобы не подключать его дважды.
 
 ## Обновление
 
