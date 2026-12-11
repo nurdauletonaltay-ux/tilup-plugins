@@ -1,0 +1,9 @@
+{
+  "name": "tilup-plugins",
+  "owner": { "name": "Нұрдаулет Оңалтай" },
+  "plugins": [{
+    "name": "tilup",
+    "source": "./plugins/tilup",
+    "description": "TilUp 1.0.0: компоненты, токены и правила сборки экранов в Figma"
+  }]
+}
