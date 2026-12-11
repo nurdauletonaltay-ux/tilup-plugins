@@ -1,0 +1,131 @@
+{
+  "verifiedOn": "2026-12-11",
+  "method": "Figma node geometry plus visual screenshot review; no user testing",
+  "screens": [
+    {
+      "id": "39:51",
+      "name": "01 / Кіру · Desktop",
+      "width": 1440,
+      "height": 1024,
+      "instances": 8,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:139",
+      "name": "02 / Тіркелу · Desktop",
+      "width": 1440,
+      "height": 1024,
+      "instances": 9,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:222",
+      "name": "03 / Кодты растау · Desktop",
+      "width": 1440,
+      "height": 1024,
+      "instances": 9,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:307",
+      "name": "04 / Онбординг · Мақсат · Desktop",
+      "width": 1440,
+      "height": 1024,
+      "instances": 12,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:383",
+      "name": "05 / Онбординг · Деңгей · Desktop",
+      "width": 1440,
+      "height": 1024,
+      "instances": 11,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:462",
+      "name": "06 / Басты бет · Desktop",
+      "width": 1440,
+      "height": 1222,
+      "instances": 28,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:617",
+      "name": "07 / Курстар және тарифтер · Desktop",
+      "width": 1440,
+      "height": 1400,
+      "instances": 32,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:765",
+      "name": "08 / Профиль · Desktop",
+      "width": 1440,
+      "height": 1256,
+      "instances": 34,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:886",
+      "name": "09 / Сабақ · Тапсырма · Desktop",
+      "width": 1440,
+      "height": 1120,
+      "instances": 20,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    },
+    {
+      "id": "39:974",
+      "name": "10 / Сабақ · Түсіндірме · Desktop",
+      "width": 1440,
+      "height": 1120,
+      "instances": 20,
+      "images": 0,
+      "zeroText": [],
+      "outside": []
+    }
+  ],
+  "instanceCount": 183,
+  "narrowComponents": {
+    "width": 320,
+    "components": [
+      "Input",
+      "Feedback",
+      "Course card",
+      "Heading"
+    ],
+    "overflow": 0
+  },
+  "pages": [
+    {
+      "id": "0:1",
+      "name": "Design"
+    },
+    {
+      "id": "2:2",
+      "name": "UX Research"
+    },
+    {
+      "id": "2:3",
+      "name": "Design System"
+    }
+  ]
+}

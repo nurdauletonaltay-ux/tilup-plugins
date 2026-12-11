@@ -1,0 +1,104 @@
+{
+  "size": 24,
+  "icons": [
+    {
+      "id": "22:66",
+      "key": "6f05980676b17af8687d1665cd4ba55ba772f4e8",
+      "name": "Arrows / Arrow Left",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "22:69",
+      "key": "58ba42a5c8f113636ade3f42bf600ebbdda9f999",
+      "name": "Arrows / Chevron Right",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "22:73",
+      "key": "4ee49217796f34dbefbf68231d99a439d9b10e40",
+      "name": "Actions / Close",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "22:76",
+      "key": "284a4c09ef44af27f26a6b43ac37a3245d65ef85",
+      "name": "Actions / Check",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "22:81",
+      "key": "cf3fc3b3a9fcc594ef1b656bccbfa8a20c834a46",
+      "name": "Media / Volume",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "22:84",
+      "key": "00f9f0143c7d8de9e768ab9640babb870c937b92",
+      "name": "Navigation / Home",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "22:88",
+      "key": "0f0beea2d10eafc6ebf9edf8d626fba9a7af3f93",
+      "name": "Navigation / Book",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "22:93",
+      "key": "fdfd667a17b3e8082ee9428873512aedf6788986",
+      "name": "Navigation / Chart",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "22:97",
+      "key": "6332d045c17e6998e2e71007fe2bcdb3eb935604",
+      "name": "Navigation / User",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 24,
+      "height": 24
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "fileKey": "oIGzTvkLMeHR3gSyQ4Dlag",
+  "pageId": "2:3",
+  "verifiedOn": "2026-12-11",
+  "publication": "UNPUBLISHED",
+  "components": [
+    {
+      "id": "24:34",
+      "key": "7157df2d8e8450b67d722b62c61e680e28ea9ca1",
+      "name": "Button",
+      "type": "COMPONENT_SET",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Label#24:0": {
+          "type": "TEXT",
+          "defaultValue": "Жалғастыру"
+        },
+        "Show icon#24:7": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "Icon#24:14": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "22:66",
+          "preferredValues": []
+        },
+        "Variant": {
+          "type": "VARIANT",
+          "defaultValue": "Primary",
+          "variantOptions": [
+            "Primary",
+            "Secondary",
+            "Ghost"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Disabled",
+            "Hover",
+            "Pressed",
+            "Focus"
+          ]
+        },
+        "Size": {
+          "type": "VARIANT",
+          "defaultValue": "L",
+          "variantOptions": [
+            "L",
+            "M"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "24:4",
+          "key": "7bf902af1a9c87b78641cae087e188670745b0f5",
+          "name": "Variant=Primary, State=Default, Size=L"
+        },
+        {
+          "id": "24:9",
+          "key": "e13ccbd163b5a8e839234804b93fa21fe979231e",
+          "name": "Variant=Primary, State=Disabled, Size=L"
+        },
+        {
+          "id": "24:14",
+          "key": "12a050a557467d4e63a23785b8c5d3ef82f14424",
+          "name": "Variant=Secondary, State=Default, Size=L"
+        },
+        {
+          "id": "24:19",
+          "key": "3dd5aecc6c098d38037f8013a577890efa215fa3",
+          "name": "Variant=Secondary, State=Disabled, Size=L"
+        },
+        {
+          "id": "24:24",
+          "key": "0703e16e6d360fe1c6f372517acbebc5d25844b3",
+          "name": "Variant=Ghost, State=Default, Size=L"
+        },
+        {
+          "id": "24:29",
+          "key": "822fa6fa4c7690bd7805c5c91e908721ed18a35d",
+          "name": "Variant=Ghost, State=Disabled, Size=L"
+        },
+        {
+          "id": "32:31",
+          "key": "c61c580b5bf7d499cfa745b233013d916f451cb2",
+          "name": "Variant=Primary, State=Default, Size=M"
+        },
+        {
+          "id": "32:34",
+          "key": "97d3fd79a97e7ce35175282447a520f8308eb27f",
+          "name": "Variant=Primary, State=Hover, Size=M"
+        },
+        {
+          "id": "32:37",
+          "key": "2dc3e1c7fcd6462b13183c256e7795c5f2491c66",
+          "name": "Variant=Primary, State=Pressed, Size=M"
+        },
+        {
+          "id": "32:40",
+          "key": "fee380dd1deb37c7144fee99f0592c75b2fcdb27",
+          "name": "Variant=Primary, State=Disabled, Size=M"
+        },
+        {
+          "id": "32:43",
+          "key": "5678d800dca98b97390e383534f245350b329cc0",
+          "name": "Variant=Primary, State=Focus, Size=M"
+        },
+        {
+          "id": "32:46",
+          "key": "ca05a126db2eec422e64a6397da538c94a21b397",
+          "name": "Variant=Primary, State=Hover, Size=L"
+        },
+        {
+          "id": "32:49",
+          "key": "0f7bddaacf9e96d78798e2986c0523dc13416889",
+          "name": "Variant=Primary, State=Pressed, Size=L"
+        },
+        {
+          "id": "32:52",
+          "key": "f371bcfc10e51623dfbe751e435c3f940ca6b394",
+          "name": "Variant=Primary, State=Focus, Size=L"
+        },
+        {
+          "id": "32:55",
+          "key": "317d9f02d1d24bc143673348c9746f6bea13143f",
+          "name": "Variant=Secondary, State=Default, Size=M"
+        },
+        {
+          "id": "32:58",
+          "key": "ca35c723e7830096fb90367a645330c805a9fcca",
+          "name": "Variant=Secondary, State=Hover, Size=M"
+        },
+        {
+          "id": "32:61",
+          "key": "ef166d36b74e809bbd9831fe7ea4193f0f1faeef",
+          "name": "Variant=Secondary, State=Pressed, Size=M"
+        },
+        {
+          "id": "32:64",
+          "key": "04f5d44930650329401e790f8e206b51315444aa",
+          "name": "Variant=Secondary, State=Disabled, Size=M"
+        },
+        {
+          "id": "32:67",
+          "key": "86623d586f42c65d3f89a78ae5305db1fd5ff1d9",
+          "name": "Variant=Secondary, State=Focus, Size=M"
+        },
+        {
+          "id": "32:70",
+          "key": "e8f8de71f082392d0f0504e8be509965a8910fab",
+          "name": "Variant=Secondary, State=Hover, Size=L"
+        },
+        {
+          "id": "32:73",
+          "key": "14ee755573da2092c4934ba7de9e1f2d15bfd917",
+          "name": "Variant=Secondary, State=Pressed, Size=L"
+        },
+        {
+          "id": "32:76",
+          "key": "a3a8e220e7e7dc4399e7082066cadb129c31c4e5",
+          "name": "Variant=Secondary, State=Focus, Size=L"
+        },
+        {
+          "id": "32:79",
+          "key": "b4263f7b9d0efe408c3fefc77e647c43b395448a",
+          "name": "Variant=Ghost, State=Default, Size=M"
+        },
+        {
+          "id": "32:82",
+          "key": "eb03aa3df37f5a47bdfdf309f7fa987e19b1880e",
+          "name": "Variant=Ghost, State=Hover, Size=M"
+        },
+        {
+          "id": "32:85",
+          "key": "0dd2ddcc4715bf0af35187d83f0afdd7068b0dde",
+          "name": "Variant=Ghost, State=Pressed, Size=M"
+        },
+        {
+          "id": "32:88",
+          "key": "a64d9f64ade8912ec6a8ce5f9fafd3ce7b235a36",
+          "name": "Variant=Ghost, State=Disabled, Size=M"
+        },
+        {
+          "id": "32:91",
+          "key": "00b9f99f3d811628114b7efe5ec89c6864b7e7d7",
+          "name": "Variant=Ghost, State=Focus, Size=M"
+        },
+        {
+          "id": "32:94",
+          "key": "57d0fdbbb29eed0cebf7912ab734c2ca3927cc42",
+          "name": "Variant=Ghost, State=Hover, Size=L"
+        },
+        {
+          "id": "32:97",
+          "key": "19e43dc22c676c21aafae637dd307d54e3d963de",
+          "name": "Variant=Ghost, State=Pressed, Size=L"
+        },
+        {
+          "id": "32:100",
+          "key": "7f4e19519cd9202fa716ef55f9e3dcaffff6c5e2",
+          "name": "Variant=Ghost, State=Focus, Size=L"
+        }
+      ],
+      "width": 1200,
+      "height": 352
+    },
+    {
+      "id": "24:35",
+      "key": "69713f832048a56c1d38c8594f6f5297a2b0ce54",
+      "name": "Tag",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Label#24:21": {
+          "type": "TEXT",
+          "defaultValue": "Тыңдау"
+        },
+        "Show icon#24:22": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Icon#24:23": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "22:81",
+          "preferredValues": []
+        }
+      },
+      "variants": [],
+      "width": 99,
+      "height": 28
+    },
+    {
+      "id": "24:41",
+      "key": "96a498f6c0601616a3c7bca0ee3570f268c0342b",
+      "name": "Progress bar",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {},
+      "variants": [],
+      "width": 320,
+      "height": 8
+    },
+    {
+      "id": "25:5",
+      "key": "9a87858308623c1cad919e5271629c90f7c9221e",
+      "name": "Top bar",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Icon#25:0": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "22:66",
+          "preferredValues": []
+        },
+        "Counter#25:1": {
+          "type": "TEXT",
+          "defaultValue": "1/3"
+        },
+        "Show counter#25:2": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        }
+      },
+      "variants": [],
+      "width": 342,
+      "height": 24
+    },
+    {
+      "id": "25:32",
+      "key": "a386ccf6d1ce5fab463a6dc32c23f6aec43a5624",
+      "name": "Choice",
+      "type": "COMPONENT_SET",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Title#25:3": {
+          "type": "TEXT",
+          "defaultValue": "Жұмыс"
+        },
+        "Subtitle#25:8": {
+          "type": "TEXT",
+          "defaultValue": "Хат жазу, жиналыс, сұхбат"
+        },
+        "Show subtitle#25:13": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Selected",
+            "Correct",
+            "Incorrect"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "25:12",
+          "key": "2b40d7256927613199ebbf19f10cc5501d7b4d4a",
+          "name": "State=Default"
+        },
+        {
+          "id": "25:17",
+          "key": "b0c716169c7a9a9a9ba608b0248a0a3f5490d344",
+          "name": "State=Selected"
+        },
+        {
+          "id": "25:22",
+          "key": "b296989f82c9a637fa9f709e7eecf1cbf09275ab",
+          "name": "State=Correct"
+        },
+        {
+          "id": "25:27",
+          "key": "dc12bf2c1a38a2a132664d4353f4e13097768872",
+          "name": "State=Incorrect"
+        }
+      ],
+      "width": 390,
+      "height": 402
+    },
+    {
+      "id": "25:33",
+      "key": "a90ccddef731870239337204ffea22a55b576a6e",
+      "name": "Section header",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Title#25:18": {
+          "type": "TEXT",
+          "defaultValue": "Сізге ұсынамыз"
+        },
+        "Action#25:19": {
+          "type": "TEXT",
+          "defaultValue": "Барлық курс"
+        },
+        "Show action#25:20": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        }
+      },
+      "variants": [],
+      "width": 342,
+      "height": 28
+    },
+    {
+      "id": "33:51",
+      "key": "97a927432da2a1c5181b137e34bb691d08ba5784",
+      "name": "Input",
+      "type": "COMPONENT_SET",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Label#33:4": {
+          "type": "TEXT",
+          "defaultValue": "Email"
+        },
+        "Value#33:5": {
+          "type": "TEXT",
+          "defaultValue": "you@example.com"
+        },
+        "Hint#33:6": {
+          "type": "TEXT",
+          "defaultValue": "Кодты осы поштаға жібереміз"
+        },
+        "Show hint#33:7": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Focus",
+            "Error",
+            "Disabled"
+          ]
+        },
+        "Size": {
+          "type": "VARIANT",
+          "defaultValue": "L",
+          "variantOptions": [
+            "L",
+            "M"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "33:11",
+          "key": "1f674dc660e6177ef60b345976b00e0740aceb60",
+          "name": "State=Default, Size=L"
+        },
+        {
+          "id": "33:16",
+          "key": "97646e6cd884a654d9bb9bce79c6f19106f3cbd6",
+          "name": "State=Focus, Size=L"
+        },
+        {
+          "id": "33:21",
+          "key": "f95737046afdfee0a1d11140194d083adc9b00bd",
+          "name": "State=Error, Size=L"
+        },
+        {
+          "id": "33:26",
+          "key": "f876c9cdec2ed6544372e381c1cab67b05952cb5",
+          "name": "State=Disabled, Size=L"
+        },
+        {
+          "id": "33:31",
+          "key": "927b6029fe7ac622c330c5dcdf872871cb85dd09",
+          "name": "State=Default, Size=M"
+        },
+        {
+          "id": "33:36",
+          "key": "35aa8898498b940bfb73eb5f433af6b31f5dbc91",
+          "name": "State=Focus, Size=M"
+        },
+        {
+          "id": "33:41",
+          "key": "811c788b4184e4516abbc29c74fc98326700826f",
+          "name": "State=Error, Size=M"
+        },
+        {
+          "id": "33:46",
+          "key": "39b832689295aaed04255eb867c6f3fb86ab7988",
+          "name": "State=Disabled, Size=M"
+        }
+      ],
+      "width": 1824,
+      "height": 364
+    },
+    {
+      "id": "33:60",
+      "key": "5731a768b995390bbc05ed305f172db5d3bad655",
+      "name": "Nav item",
+      "type": "COMPONENT_SET",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Label#33:10": {
+          "type": "TEXT",
+          "defaultValue": "Басты"
+        },
+        "Icon#33:11": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "22:84",
+          "preferredValues": []
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Active"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "33:52",
+          "key": "52a1335c355774fc5b59bebbb471407576fd4fe1",
+          "name": "State=Default"
+        },
+        {
+          "id": "33:56",
+          "key": "63dd48eea752d6f5d4fa677ab62d30b2b95b5103",
+          "name": "State=Active"
+        }
+      ],
+      "width": 544,
+      "height": 164
+    },
+    {
+      "id": "33:61",
+      "key": "03599fee673e4748312366e13cdb3fbef44e4d12",
+      "name": "Avatar",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Initials#33:12": {
+          "type": "TEXT",
+          "defaultValue": "A"
+        }
+      },
+      "variants": [],
+      "width": 48,
+      "height": 48
+    },
+    {
+      "id": "33:63",
+      "key": "e8721750c6377c778163ca999fe5b266c5c2b5bf",
+      "name": "Heading",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Title#33:13": {
+          "type": "TEXT",
+          "defaultValue": "Бүгін бір қадам алға"
+        },
+        "Subtitle#33:14": {
+          "type": "TEXT",
+          "defaultValue": "Өз мақсатыңызға сай ағылшын үйреніңіз"
+        },
+        "Show subtitle#33:15": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        }
+      },
+      "variants": [],
+      "width": 1248,
+      "height": 68
+    },
+    {
+      "id": "33:66",
+      "key": "fe24004558e856e5a84bc259f43dcd4701a89bc3",
+      "name": "Stat card",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Value#33:16": {
+          "type": "TEXT",
+          "defaultValue": "12"
+        },
+        "Label#33:17": {
+          "type": "TEXT",
+          "defaultValue": "Аяқталған сабақ"
+        },
+        "Detail#33:18": {
+          "type": "TEXT",
+          "defaultValue": "Осы айда +4 сабақ"
+        }
+      },
+      "variants": [],
+      "width": 248,
+      "height": 154
+    },
+    {
+      "id": "33:79",
+      "key": "1383db104205a8d87ac90f095e475086a7cc9d18",
+      "name": "Feedback",
+      "type": "COMPONENT_SET",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Title#33:21": {
+          "type": "TEXT",
+          "defaultValue": "Келесі қадам"
+        },
+        "Body#33:22": {
+          "type": "TEXT",
+          "defaultValue": "Бір қысқа сабақтан бастаңыз. Жауаптың түсіндірмесін бірден көресіз."
+        },
+        "Tone": {
+          "type": "VARIANT",
+          "defaultValue": "Info",
+          "variantOptions": [
+            "Info",
+            "Success",
+            "Error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "33:70",
+          "key": "10bf68394f666197de0e491405c929977c52ae5f",
+          "name": "Tone=Info"
+        },
+        {
+          "id": "33:73",
+          "key": "64cc7f9d408874b2ccb781f36b84f97e26a2522c",
+          "name": "Tone=Success"
+        },
+        {
+          "id": "33:76",
+          "key": "f7f3a57896ab8ee68330965a53f8a89cae013b2c",
+          "name": "Tone=Error"
+        }
+      ],
+      "width": 824,
+      "height": 754
+    },
+    {
+      "id": "33:80",
+      "key": "7efe609e47d460d7eedb6ed218bb5a4ec734ff52",
+      "name": "Lesson row",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Title#33:23": {
+          "type": "TEXT",
+          "defaultValue": "Жиналыста өзіңді таныстыру"
+        },
+        "Meta#33:24": {
+          "type": "TEXT",
+          "defaultValue": "Сөйлеу · 8 минут"
+        }
+      },
+      "variants": [],
+      "width": 700,
+      "height": 82
+    },
+    {
+      "id": "33:88",
+      "key": "8dd54cf5f03df93f506ae40368b55d2ef10795d5",
+      "name": "Course card",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Title#33:25": {
+          "type": "TEXT",
+          "defaultValue": "Жұмысқа арналған ағылшын"
+        },
+        "Meta#33:26": {
+          "type": "TEXT",
+          "defaultValue": "24 қысқа сабақ · A2 деңгейі"
+        },
+        "Show progress#33:27": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        }
+      },
+      "variants": [],
+      "width": 360,
+      "height": 246
+    },
+    {
+      "id": "33:106",
+      "key": "8503bdd0a0aa906d197b200c2b22c4b4f395c4b2",
+      "name": "Web header",
+      "type": "COMPONENT",
+      "publishStatus": "UNPUBLISHED",
+      "properties": {
+        "Show navigation#33:28": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Show account#33:29": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        }
+      },
+      "variants": [],
+      "width": 1440,
+      "height": 88
+    }
+  ]
+}
